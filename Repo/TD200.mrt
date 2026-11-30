@@ -6,7 +6,7 @@
     <DataSources isList="true" count="2">
       <Table0 Ref="2" type="DataTableSource" isKey="true">
         <Alias>Table0</Alias>
-        <Columns isList="true" count="77">
+        <Columns isList="true" count="78">
           <value>Ma_Dvcs,System.String</value>
           <value>Stt_Rec,System.String</value>
           <value>Ma_Ct,System.String</value>
@@ -80,6 +80,7 @@
           <value>User_Id,System.Decimal</value>
           <value>Ten_Kho,System.String</value>
           <value>Ten_KhoN,System.String</value>
+          <value>UserName,System.String</value>
           <value>Bang_Chu,System.String</value>
           <value>Mau_In,System.String</value>
           <value>Tu_Ngay,System.String</value>
@@ -91,7 +92,7 @@
       </Table0>
       <Table1 Ref="3" type="DataTableSource" isKey="true">
         <Alias>Table1</Alias>
-        <Columns isList="true" count="74">
+        <Columns isList="true" count="75">
           <value>Bold,System.String</value>
           <value>Ma_Dvcs,System.String</value>
           <value>Stt_Rec,System.String</value>
@@ -166,6 +167,7 @@
           <value>User_Id,System.Decimal</value>
           <value>Ten_Kho,System.String</value>
           <value>Ten_KhoN,System.String</value>
+          <value>UserName,System.String</value>
         </Columns>
         <Dictionary isRef="1" />
         <Name>Table1</Name>
@@ -176,23 +178,23 @@
     <Report isRef="0" />
     <Resources isList="true" count="0" />
     <Variables isList="true" count="17">
-      <value>,M_DIA_CHI,M_DIA_CHI,,System.String,P102A2_x002C__x0020_Ngõ_x0020_102_x0020_Nguyễn_x0020_Huy_x0020_Tưởng_x002C__x0020_Thanh_x0020_Xuân_x0020_Trung_x002C__x0020_Thanh_x0020_Xuân_x002C__x0020_Hà_x0020_Nội,False,False,False,False</value>
-      <value>,M_DIEN_THOAI,M_DIEN_THOAI,,System.String,_x0030_903.296.818,False,False,False,False</value>
+      <value>,M_DIA_CHI,M_DIA_CHI,,System.String,_x0039_6_x0020_Phan_x0020_Bội_x0020_Châu_x002C__x0020_Phường_x0020_Bàn_x0020_Thạch_x002C__x0020_Thành_x0020_phố_x0020_Đà_x0020_Nẵng_x002C__x0020_Việt_x0020_Nam,False,False,False,False</value>
+      <value>,M_DIEN_THOAI,M_DIEN_THOAI,,System.String,,False,False,False,False</value>
       <value>,M_EMAIL,M_EMAIL,,System.String,,False,False,False,False</value>
-      <value>,M_FAX,M_FAX,,System.String,_x0030_4.3996.4617,False,False,False,False</value>
-      <value>,M_MA_SO_THUE,M_MA_SO_THUE,,System.String,_x0030_101407560,False,False,False,False</value>
-      <value>,M_TEN_CTY,M_TEN_CTY,,System.String,CÔNG_x0020_TY_x0020_TNHH_x0020_LÊ_x0020_XUÂN,False,False,False,False</value>
-      <value>,M_TEN_TCTY,M_TEN_TCTY,,System.String,UBND_x0020_THÀNH_x0020_PHỐ_x0020_HÀ_x0020_NỘI,False,False,False,False</value>
-      <value>,M_TEN_GD,M_TEN_GD,,System.String,Nguyễn_x0020_Quang_x0020_Hưng,False,False,False,False</value>
-      <value>,M_TEN_KTT,M_TEN_KTT,,System.String,Nguyễn_x0020_Thị_x0020_Loan,False,False,False,False</value>
+      <value>,M_FAX,M_FAX,,System.String,,False,False,False,False</value>
+      <value>,M_MA_SO_THUE,M_MA_SO_THUE,,System.String,_x0034_001269120,False,False,False,False</value>
+      <value>,M_TEN_CTY,M_TEN_CTY,,System.String,CÔNG_x0020_TY_x0020_CỔ_x0020_PHẨN_x0020_Ô_x0020_TÔ_x0020_NĂNG_x0020_LƯỢNG_x0020_XANH,False,False,False,False</value>
+      <value>,M_TEN_TCTY,M_TEN_TCTY,,System.String,CÔNG_x0020_TY_x0020_CỔ_x0020_PHẨN_x0020_Ô_x0020_TÔ_x0020_NĂNG_x0020_LƯỢNG_x0020_XANH,False,False,False,False</value>
+      <value>,M_TEN_GD,M_TEN_GD,,System.String,,False,False,False,False</value>
+      <value>,M_TEN_KTT,M_TEN_KTT,,System.String,VY_x0020_THỊ_x0020_HỒNG_x0020_TRINH,False,False,False,False</value>
       <value>,M_WEBSITE,M_WEBSITE,,System.String,,False,False,False,False</value>
-      <value>,M_TEN_NLB,M_TEN_NLB,,System.String,Admin:_x0020_Hotline_x0020_1900.54.54.34111,False,False,False,False</value>
-      <value>,M_TITLE1,M_TITLE1,,System.String,DANH_x0020_MỤC_x0020_TÀI_x0020_KHOẢN,False,False,False,False</value>
-      <value>,M_TITLE2,M_TITLE2,,System.String,LIST_x0020_OF_x0020_ACCOUNT,False,False,False,False</value>
-      <value>,SO_LIEN,SO_LIEN,,System.String,_x0031_,False,False,False,False</value>
+      <value>,M_TEN_NLB,M_TEN_NLB,,System.String,Đoàn_x0020_Quang_x0020_Hưng,False,False,False,False</value>
+      <value>,M_TITLE1,M_TITLE1,,System.String,PHIẾU_x0020_XE_x0020_RA_x0020_CỔNG,False,False,False,False</value>
+      <value>,M_TITLE2,M_TITLE2,,System.String,,False,False,False,False</value>
+      <value>,SO_LIEN,SO_LIEN,,System.String,_x0030_,False,False,False,False</value>
       <value>,SO_CT_GOC,SO_CT_GOC,,System.String,,False,False,False,False</value>
       <value>,STT_SO_LIEN,STT_SO_LIEN,,System.String,_x0031_,False,False,False,False</value>
-      <value>,STT_REC,STT_REC,,System.String,D000000005TD2,False,False,False,False</value>
+      <value>,STT_REC,STT_REC,,System.String,D000000929TD2,False,False,False,False</value>
     </Variables>
   </Dictionary>
   <EngineVersion>EngineV2</EngineVersion>
@@ -563,7 +565,7 @@
         <ReportSummaryBand1 Ref="39" type="ReportSummaryBand" isKey="true">
           <Brush>Transparent</Brush>
           <ClientRectangle>0,3,7.77,2.4</ClientRectangle>
-          <Components isList="true" count="12">
+          <Components isList="true" count="13">
             <Text44 Ref="40" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>5.3,0,2,0.2</ClientRectangle>
@@ -738,17 +740,35 @@
               <Type>SystemVariables</Type>
               <VertAlignment>Center</VertAlignment>
             </Text54>
-            <HorizontalLinePrimitive3 Ref="52" type="HorizontalLinePrimitive" isKey="true">
+            <Text1 Ref="52" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.6,1.5,1.3,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Times New Roman,11</Font>
+              <Guid>7f76ed7b45af443284016da31035a144</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="4" />
+              <Parent isRef="39" />
+              <Text>{Table0.UserName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <HorizontalLinePrimitive3 Ref="53" type="HorizontalLinePrimitive" isKey="true">
               <ClientRectangle>0,1.99,7.7,0.01</ClientRectangle>
               <Color>Black</Color>
-              <EndCap Ref="53" type="Cap" isKey="true">
+              <EndCap Ref="54" type="Cap" isKey="true">
                 <Color>Black</Color>
               </EndCap>
               <Guid>6b3414f8cc754ee782b34838ed565dd3</Guid>
               <Name>HorizontalLinePrimitive3</Name>
               <Page isRef="4" />
               <Parent isRef="39" />
-              <StartCap Ref="54" type="Cap" isKey="true">
+              <StartCap Ref="55" type="Cap" isKey="true">
                 <Color>Black</Color>
               </StartCap>
             </HorizontalLinePrimitive3>
@@ -759,45 +779,45 @@
           <Page isRef="4" />
           <Parent isRef="4" />
         </ReportSummaryBand1>
-        <StartPointPrimitive10 Ref="55" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+        <StartPointPrimitive10 Ref="56" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
           <ClientRectangle>7.8,0.5,0,0</ClientRectangle>
           <Name>StartPointPrimitive10</Name>
           <Page isRef="4" />
           <Parent isRef="4" />
           <ReferenceToGuid>843af777aad44510ba08bf5aeec8f560</ReferenceToGuid>
         </StartPointPrimitive10>
-        <EndPointPrimitive10 Ref="56" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+        <EndPointPrimitive10 Ref="57" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
           <ClientRectangle>7.8,0.9,0,0</ClientRectangle>
           <Name>EndPointPrimitive10</Name>
           <Page isRef="4" />
           <Parent isRef="4" />
           <ReferenceToGuid>843af777aad44510ba08bf5aeec8f560</ReferenceToGuid>
         </EndPointPrimitive10>
-        <VerticalLinePrimitive3 Ref="57" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive3 Ref="58" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>5.4,0.4,0.01,0.4</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="58" type="Cap" isKey="true">
+          <EndCap Ref="59" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>5b6fa5e3a3f84e7f80b9492cc80c8807</Guid>
           <Name>VerticalLinePrimitive3</Name>
           <Page isRef="4" />
           <Parent isRef="4" />
-          <StartCap Ref="59" type="Cap" isKey="true">
+          <StartCap Ref="60" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive3>
-        <VerticalLinePrimitive4 Ref="60" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive4 Ref="61" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>7.7,0.4,0.01,0.4</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="61" type="Cap" isKey="true">
+          <EndCap Ref="62" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>958fe1f6c9604d86bb3ff72e58f6bf7c</Guid>
           <Name>VerticalLinePrimitive4</Name>
           <Page isRef="4" />
           <Parent isRef="4" />
-          <StartCap Ref="62" type="Cap" isKey="true">
+          <StartCap Ref="63" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive4>
@@ -810,14 +830,14 @@
       <PageWidth>8.27</PageWidth>
       <PaperSize>A4</PaperSize>
       <Report isRef="0" />
-      <Watermark Ref="63" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+      <Watermark Ref="64" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
         <Font>Arial,100</Font>
         <ShowBehind>True</ShowBehind>
         <TextBrush>[50:0:0:0]</TextBrush>
       </Watermark>
     </Page1>
   </Pages>
-  <PrinterSettings Ref="64" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <PrinterSettings Ref="65" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
   <ReferencedAssemblies isList="true" count="8">
     <value>System.Dll</value>
     <value>System.Drawing.Dll</value>
@@ -829,10 +849,10 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>10/23/2026 10:32:05 AM</ReportChanged>
+  <ReportChanged>11/30/2026 8:26:34 AM</ReportChanged>
   <ReportCreated>1/11/2017 11:57:33 AM</ReportCreated>
   <ReportFile>D:\Cyber\VINFAST_OMODA_QuangNgai\Repo\TD200.mrt</ReportFile>
-  <ReportGuid>3b2737af1ba24702b8676aba60063a55</ReportGuid>
+  <ReportGuid>cbbec0cceb114c8cac08d52ec7873530</ReportGuid>
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Inches</ReportUnit>
@@ -863,7 +883,7 @@ End Namespace
 </Script>
   <ScriptLanguage>VB</ScriptLanguage>
   <Styles isList="true" count="1">
-    <StyleData1 Ref="65" type="Stimulsoft.Report.StiStyle" isKey="true">
+    <StyleData1 Ref="66" type="Stimulsoft.Report.StiStyle" isKey="true">
       <AllowUseBorderFormatting>False</AllowUseBorderFormatting>
       <AllowUseBorderSides>False</AllowUseBorderSides>
       <AllowUseFont>False</AllowUseFont>
