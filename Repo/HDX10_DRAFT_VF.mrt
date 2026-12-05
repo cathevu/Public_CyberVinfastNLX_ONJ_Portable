@@ -1727,7 +1727,9 @@ Các thông số kỹ thuật: Theo tiêu chuẩn của Nhà sản xuất &lt;br
             <Text179 Ref="133" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
+              <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
+              <CanShrink>True</CanShrink>
               <ClientRectangle>0,0.4,7,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,12</Font>
@@ -3851,7 +3853,7 @@ Các thông số kỹ thuật: Theo tiêu chuẩn của Nhà sản xuất &lt;br
             <Text62 Ref="280" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
-              <ClientRectangle>0.2,2.9,3,0.5</ClientRectangle>
+              <ClientRectangle>0.4,2.9,2.2,0.5</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,12,Bold</Font>
               <Guid>0b28ad0433a745e29dbd85c8b7613b90</Guid>
@@ -3922,10 +3924,10 @@ Các thông số kỹ thuật: Theo tiêu chuẩn của Nhà sản xuất &lt;br
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>11/30/2026 10:31:08 AM</ReportChanged>
+  <ReportChanged>12/2/2026 5:31:34 PM</ReportChanged>
   <ReportCreated>1/11/2017 3:48:09 PM</ReportCreated>
   <ReportFile>D:\Cyber\VINFAST_OMODA_QuangNgai\Repo\HDX10_Draft_VF.mrt</ReportFile>
-  <ReportGuid>9a8d672276b948ed8db953c8c119bfe7</ReportGuid>
+  <ReportGuid>de251f77ae3a4af0b6c921214dbae612</ReportGuid>
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Inches</ReportUnit>
