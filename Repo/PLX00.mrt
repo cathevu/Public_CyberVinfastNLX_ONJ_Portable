@@ -396,55 +396,59 @@
       <Border>None;Black;2;Solid;False;4;Black</Border>
       <Brush>Transparent</Brush>
       <Components isList="true" count="15">
-        <PageFooterBand2 Ref="10" type="PageFooterBand" isKey="true">
+        <PageFooterBand4 Ref="10" type="PageFooterBand" isKey="true">
           <Brush>Transparent</Brush>
+          <CanShrink>True</CanShrink>
           <ClientRectangle>0,15.47,7.13,0.2</ClientRectangle>
           <Components isList="true" count="2">
             <Text1 Ref="11" type="Text" isKey="true">
+              <Border>None;Transparent;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
-              <CanGrow>True</CanGrow>
-              <ClientRectangle>6.1,0,0.9,0.2</ClientRectangle>
+              <ClientRectangle>6.5,0,0.6,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
-              <Font>Times New Roman,11,Bold| Italic</Font>
-              <Guid>67db39e50750428f95866f04b8dd9b57</Guid>
-              <HorAlignment>Width</HorAlignment>
+              <Font>Times New Roman,8</Font>
+              <Guid>619a7d01524d449088866fc9cfb85f1e</Guid>
+              <HorAlignment>Right</HorAlignment>
               <Margins>0,0,0,0</Margins>
               <Name>Text1</Name>
               <Page isRef="9" />
               <Parent isRef="10" />
-              <Text>{PageNofM}</Text>
+              <Text>{PageNumber}</Text>
               <TextBrush>[127:127:127]</TextBrush>
-              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
-              <Type>SystemVariables</Type>
+              <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text1>
-            <HorizontalLinePrimitive1 Ref="12" type="HorizontalLinePrimitive" isKey="true">
-              <ClientRectangle>0,0,7.1,0.01</ClientRectangle>
-              <Color>Black</Color>
-              <EndCap Ref="13" type="Cap" isKey="true">
-                <Color>Black</Color>
-              </EndCap>
-              <Guid>0328867621564620ab995a6ec8ae3731</Guid>
-              <Name>HorizontalLinePrimitive1</Name>
+            <Text8 Ref="12" type="Text" isKey="true">
+              <AllowHtmlTags>True</AllowHtmlTags>
+              <Border>None;Transparent;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,6.5,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Times New Roman,8</Font>
+              <Guid>0bd377982a5f46d5acca4e837a97cc60</Guid>
+              <HorAlignment>Width</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text8</Name>
               <Page isRef="9" />
               <Parent isRef="10" />
-              <StartCap Ref="14" type="Cap" isKey="true">
-                <Color>Black</Color>
-              </StartCap>
-              <Style>Dot</Style>
-            </HorizontalLinePrimitive1>
+              <Text>PHỤ LỤC HỢP ĐỒNG MUA BÁN XE ĐIỆN VINFAST_VER. 2.0&lt;i&gt;(Áp dụng đối với khách hàng lẻ)&lt;/i&gt;{Table0.Duyet}</Text>
+              <TextBrush>[127:127:127]</TextBrush>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text8>
           </Components>
           <Conditions isList="true" count="0" />
-          <Guid>42cf3d6b68424c84b191b58385a37f07</Guid>
-          <Name>PageFooterBand2</Name>
+          <Guid>861a0516768842c0ad17c9b3335e779c</Guid>
+          <Name>PageFooterBand4</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-        </PageFooterBand2>
-        <ReportTitleBand2 Ref="15" type="ReportTitleBand" isKey="true">
+        </PageFooterBand4>
+        <ReportTitleBand2 Ref="13" type="ReportTitleBand" isKey="true">
           <Brush>Transparent</Brush>
           <ClientRectangle>0,0.2,7.13,3.1</ClientRectangle>
           <Components isList="true" count="15">
-            <Text5 Ref="16" type="Text" isKey="true">
+            <Text5 Ref="14" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,0,6.9,0.3</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -454,13 +458,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text5</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>PHỤ LỤC HỢP ĐỒNG MUA BÁN XE Ô TÔ VINFAST</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text5>
-            <Text6 Ref="17" type="Text" isKey="true">
+            <Text6 Ref="15" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,0.3,6.9,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -470,13 +474,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text6</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Số: {Table0.So_Ct}</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text6>
-            <Text7 Ref="18" type="Text" isKey="true">
+            <Text7 Ref="16" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
@@ -488,7 +492,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text7</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>&lt;b&gt;KHÁCH HÀNG: {Table0.Ten_kh}&lt;/b&gt;&lt;br&gt;
 {Table0.Tieu_De1} : {Table0.Du_Lieu1}&lt;br&gt;
 {Table0.Tieu_De2} : {Table0.Du_Lieu2}&lt;br&gt;
@@ -498,7 +502,7 @@
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text7>
-            <Text9 Ref="19" type="Text" isKey="true">
+            <Text9 Ref="17" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
@@ -510,7 +514,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text9</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Bên Bán và Khách Hàng sau đây được gọi riêng là &lt;b&gt;“Bên”&lt;/b&gt; và gọi chung là &lt;b&gt;“Các Bên”&lt;/b&gt;.
 {Table0.Can_Cu}</Text>
               <TextBrush>Black</TextBrush>
@@ -519,7 +523,7 @@
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text9>
-            <Text10 Ref="20" type="Text" isKey="true">
+            <Text10 Ref="18" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <ClientRectangle>0,0.6,6.9,0.2</ClientRectangle>
@@ -530,14 +534,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text10</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Phụ lục hợp đồng mua bán xe ô tô VinFast (“&lt;b&gt;Hợp Đồng&lt;/b&gt;”) này được ký  {Table0.Ngay_hien_tai}, giữa:</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text10>
-            <Text11 Ref="21" type="Text" isKey="true">
+            <Text11 Ref="19" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,1.8,6.9,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -546,13 +550,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text11</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>("{Table0.Ten_TTCP_H}") VÀ</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text11>
-            <Text12 Ref="22" type="Text" isKey="true">
+            <Text12 Ref="20" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>1.5,1,5.5,0.2</ClientRectangle>
@@ -562,14 +566,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text12</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>: {Table0.Dia_Chi_Cty}</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text12>
-            <Text14 Ref="23" type="Text" isKey="true">
+            <Text14 Ref="21" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>1.5,1.2,5.5,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -578,13 +582,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text14</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>: {Table0.Ma_So_Thue_Cty}</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text14>
-            <Text15 Ref="24" type="Text" isKey="true">
+            <Text15 Ref="22" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>1.5,1.4,5.5,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -593,13 +597,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text15</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>: Ông/Bà {Table0.Dai_Dien_Cty}</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text15>
-            <Text16 Ref="25" type="Text" isKey="true">
+            <Text16 Ref="23" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>0,0.8,6.9,0.2</ClientRectangle>
@@ -609,14 +613,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text16</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>{ToUpperCase(Table0.Ten_Cty)}</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text16>
-            <Text17 Ref="26" type="Text" isKey="true">
+            <Text17 Ref="24" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>1.5,1.6,5.5,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -625,13 +629,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text17</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>: {Table0.Cv_Ky_KD}</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text17>
-            <Text18 Ref="27" type="Text" isKey="true">
+            <Text18 Ref="25" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,1,1.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -640,13 +644,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text18</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Địa chỉ trụ sở chính</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text18>
-            <Text19 Ref="28" type="Text" isKey="true">
+            <Text19 Ref="26" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,1.2,1.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -655,13 +659,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text19</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Mã số doanh nghiệp</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text19>
-            <Text20 Ref="29" type="Text" isKey="true">
+            <Text20 Ref="27" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,1.4,1.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -670,13 +674,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text20</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Đại diện</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text20>
-            <Text21 Ref="30" type="Text" isKey="true">
+            <Text21 Ref="28" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,1.6,1.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -685,7 +689,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text21</Name>
               <Page isRef="9" />
-              <Parent isRef="15" />
+              <Parent isRef="13" />
               <Text>Chức vụ</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
@@ -698,11 +702,11 @@
           <Page isRef="9" />
           <Parent isRef="9" />
         </ReportTitleBand2>
-        <ReportTitleBand1 Ref="31" type="ReportTitleBand" isKey="true">
+        <ReportTitleBand1 Ref="29" type="ReportTitleBand" isKey="true">
           <Brush>Transparent</Brush>
           <ClientRectangle>0,3.7,7.13,0.8</ClientRectangle>
           <Components isList="true" count="7">
-            <Text39 Ref="32" type="Text" isKey="true">
+            <Text39 Ref="30" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,0,7,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -711,13 +715,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text39</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>Điều 1. Thông tin về xe, giá trị mua bán và thanh toán</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text39>
-            <Text4 Ref="33" type="Text" isKey="true">
+            <Text4 Ref="31" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <ClientRectangle>0,0.2,7,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
@@ -726,13 +730,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text4</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>1.1 Thông tin về xe và giá trị mua bán</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text4>
-            <Text44 Ref="34" type="Text" isKey="true">
+            <Text44 Ref="32" type="Text" isKey="true">
               <Border>Top, Left, Right;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <ClientRectangle>0,0.5,0.4,0.4</ClientRectangle>
@@ -743,13 +747,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text44</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>TT</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text44>
-            <Text45 Ref="35" type="Text" isKey="true">
+            <Text45 Ref="33" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Border>Top, Left, Right;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
@@ -761,14 +765,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text45</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>Mô tả xe</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text45>
-            <Text46 Ref="36" type="Text" isKey="true">
+            <Text46 Ref="34" type="Text" isKey="true">
               <Border>Top, Left, Right;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <ClientRectangle>3.6,0.5,0.8,0.4</ClientRectangle>
@@ -779,14 +783,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text46</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>Số lượng
 </Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text46>
-            <Text47 Ref="37" type="Text" isKey="true">
+            <Text47 Ref="35" type="Text" isKey="true">
               <Border>Top, Left, Right;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <ClientRectangle>5.6,0.5,1.4,0.4</ClientRectangle>
@@ -797,14 +801,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text47</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>Thành tiền
 (VNĐ)</Text>
               <TextBrush>Black</TextBrush>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text47>
-            <Text48 Ref="38" type="Text" isKey="true">
+            <Text48 Ref="36" type="Text" isKey="true">
               <Border>Top, Left, Right;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
@@ -816,7 +820,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text48</Name>
               <Page isRef="9" />
-              <Parent isRef="31" />
+              <Parent isRef="29" />
               <Text>Đơn giá
 (VNĐ)</Text>
               <TextBrush>Black</TextBrush>
@@ -831,12 +835,12 @@
           <Page isRef="9" />
           <Parent isRef="9" />
         </ReportTitleBand1>
-        <DataBand1 Ref="39" type="DataBand" isKey="true">
+        <DataBand1 Ref="37" type="DataBand" isKey="true">
           <Brush>Transparent</Brush>
           <BusinessObjectGuid isNull="true" />
           <ClientRectangle>0,4.9,7.13,1.3</ClientRectangle>
           <Components isList="true" count="31">
-            <Text97 Ref="40" type="Text" isKey="true">
+            <Text97 Ref="38" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>0,0,0.4,1.3</ClientRectangle>
@@ -847,10 +851,10 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text97</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <Text>{Table1.Stt}</Text>
               <TextBrush>Black</TextBrush>
-              <TextFormat Ref="41" type="NumberFormat" isKey="true">
+              <TextFormat Ref="39" type="NumberFormat" isKey="true">
                 <DecimalDigits>0</DecimalDigits>
                 <GroupSeparator>.</GroupSeparator>
                 <NegativePattern>1</NegativePattern>
@@ -861,7 +865,7 @@
               <Type>DataColumn</Type>
               <VertAlignment>Center</VertAlignment>
             </Text97>
-            <Text49 Ref="42" type="Text" isKey="true">
+            <Text49 Ref="40" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
@@ -872,7 +876,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text49</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <Text>&lt;b&gt;{Table1.Ten_Kx}&lt;/b&gt; &lt;br&gt;
  Màu: &lt;b&gt;{Table1.Ten_Mau}&lt;/b&gt; &lt;br&gt;
  Số khung : {Table1.So_Khung} &lt;br&gt;
@@ -885,7 +889,7 @@
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text49>
-            <Text67 Ref="43" type="Text" isKey="true">
+            <Text67 Ref="41" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>3.6,0,0.8,1.3</ClientRectangle>
@@ -896,10 +900,10 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text67</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <Text>{Table1.SL}</Text>
               <TextBrush>Black</TextBrush>
-              <TextFormat Ref="44" type="NumberFormat" isKey="true">
+              <TextFormat Ref="42" type="NumberFormat" isKey="true">
                 <DecimalDigits>0</DecimalDigits>
                 <GroupSeparator> </GroupSeparator>
                 <NegativePattern>1</NegativePattern>
@@ -910,7 +914,7 @@
               <Type>DataColumn</Type>
               <VertAlignment>Center</VertAlignment>
             </Text67>
-            <Text66 Ref="45" type="Text" isKey="true">
+            <Text66 Ref="43" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>4.4,0,1.2,1.3</ClientRectangle>
@@ -921,10 +925,10 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text66</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <Text>{Table1.Gia_ban}</Text>
               <TextBrush>Black</TextBrush>
-              <TextFormat Ref="46" type="NumberFormat" isKey="true">
+              <TextFormat Ref="44" type="NumberFormat" isKey="true">
                 <DecimalDigits>0</DecimalDigits>
                 <GroupSeparator>.</GroupSeparator>
                 <NegativePattern>1</NegativePattern>
@@ -935,7 +939,7 @@
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text66>
-            <Text68 Ref="47" type="Text" isKey="true">
+            <Text68 Ref="45" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>5.6,0,1.4,1.3</ClientRectangle>
@@ -946,10 +950,10 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text68</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <Text>{Table1.Thanh_Tien}</Text>
               <TextBrush>Black</TextBrush>
-              <TextFormat Ref="48" type="NumberFormat" isKey="true">
+              <TextFormat Ref="46" type="NumberFormat" isKey="true">
                 <DecimalDigits>0</DecimalDigits>
                 <GroupSeparator>.</GroupSeparator>
                 <NegativePattern>1</NegativePattern>
@@ -960,211 +964,211 @@
               <Type>DataColumn</Type>
               <VertAlignment>Center</VertAlignment>
             </Text68>
-            <StartPointPrimitive2 Ref="49" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive2 Ref="47" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>3.6,0,0,0</ClientRectangle>
               <Guid>f61168e7ce844aa98c66623e5f3f3aa0</Guid>
               <Name>StartPointPrimitive2</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>ee36695ce58948d3b63149c029c2e34f</ReferenceToGuid>
             </StartPointPrimitive2>
-            <StartPointPrimitive3 Ref="50" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive3 Ref="48" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>4.4,0,0,0</ClientRectangle>
               <Guid>b84aec330b094702af574141d10f5c04</Guid>
               <Name>StartPointPrimitive3</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>e3a0fd6265194c0190c76d9ebe3912b1</ReferenceToGuid>
             </StartPointPrimitive3>
-            <StartPointPrimitive4 Ref="51" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive4 Ref="49" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>5.6,0,0,0</ClientRectangle>
               <Guid>0f28e9b663c2429fbae9d6f4e7021d8a</Guid>
               <Name>StartPointPrimitive4</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>8624a5cbf6c64ae1ac9a9656c876557d</ReferenceToGuid>
             </StartPointPrimitive4>
-            <StartPointPrimitive6 Ref="52" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive6 Ref="50" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0,0,0,0</ClientRectangle>
               <Guid>c57390d599df40ebbbded2ed0d9ad76e</Guid>
               <Name>StartPointPrimitive6</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>a49020a8336046108b33635b5ab7118b</ReferenceToGuid>
             </StartPointPrimitive6>
-            <HorizontalLinePrimitive7 Ref="53" type="HorizontalLinePrimitive" isKey="true">
+            <HorizontalLinePrimitive7 Ref="51" type="HorizontalLinePrimitive" isKey="true">
               <ClientRectangle>0,0,7,0.01</ClientRectangle>
               <Color>Black</Color>
-              <EndCap Ref="54" type="Cap" isKey="true">
+              <EndCap Ref="52" type="Cap" isKey="true">
                 <Color>Black</Color>
               </EndCap>
               <Guid>80b0eb4c7b7949a49ed8a97b940c74e3</Guid>
               <Name>HorizontalLinePrimitive7</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
-              <StartCap Ref="55" type="Cap" isKey="true">
+              <Parent isRef="37" />
+              <StartCap Ref="53" type="Cap" isKey="true">
                 <Color>Black</Color>
               </StartCap>
             </HorizontalLinePrimitive7>
-            <StartPointPrimitive1 Ref="56" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive1 Ref="54" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0.4,0,0,0</ClientRectangle>
               <Guid>abce5d6f811b45be88417eb75ab06729</Guid>
               <Name>StartPointPrimitive1</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>690b8461d81248f4b4f1590e77e43469</ReferenceToGuid>
             </StartPointPrimitive1>
-            <StartPointPrimitive7 Ref="57" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive7 Ref="55" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>3.46,0.04,0,0</ClientRectangle>
               <Name>StartPointPrimitive7</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>ee36695ce58948d3b63149c029c2e34f</ReferenceToGuid>
             </StartPointPrimitive7>
-            <StartPointPrimitive8 Ref="58" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive8 Ref="56" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>4.25,0.04,0,0</ClientRectangle>
               <Name>StartPointPrimitive8</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>e3a0fd6265194c0190c76d9ebe3912b1</ReferenceToGuid>
             </StartPointPrimitive8>
-            <StartPointPrimitive9 Ref="59" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive9 Ref="57" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>5.43,0.04,0,0</ClientRectangle>
               <Name>StartPointPrimitive9</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>8624a5cbf6c64ae1ac9a9656c876557d</ReferenceToGuid>
             </StartPointPrimitive9>
-            <StartPointPrimitive10 Ref="60" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive10 Ref="58" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>6.85,0.04,0,0</ClientRectangle>
               <Name>StartPointPrimitive10</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>f670aba851e7412698dce519832ea516</ReferenceToGuid>
             </StartPointPrimitive10>
-            <StartPointPrimitive11 Ref="61" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive11 Ref="59" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0,0.04,0,0</ClientRectangle>
               <Name>StartPointPrimitive11</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>a49020a8336046108b33635b5ab7118b</ReferenceToGuid>
             </StartPointPrimitive11>
-            <StartPointPrimitive12 Ref="62" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive12 Ref="60" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0.39,0.04,0,0</ClientRectangle>
               <Name>StartPointPrimitive12</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>690b8461d81248f4b4f1590e77e43469</ReferenceToGuid>
             </StartPointPrimitive12>
-            <StartPointPrimitive5 Ref="63" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive5 Ref="61" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>7,0,0,0</ClientRectangle>
               <Name>StartPointPrimitive5</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>71c6239c5f33494a87f2fad2b73cb326</ReferenceToGuid>
             </StartPointPrimitive5>
-            <EndPointPrimitive7 Ref="64" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive7 Ref="62" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>3.6,1.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive7</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>ee36695ce58948d3b63149c029c2e34f</ReferenceToGuid>
             </EndPointPrimitive7>
-            <EndPointPrimitive8 Ref="65" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive8 Ref="63" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>4.4,1.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive8</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>e3a0fd6265194c0190c76d9ebe3912b1</ReferenceToGuid>
             </EndPointPrimitive8>
-            <EndPointPrimitive9 Ref="66" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive9 Ref="64" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>5.6,1.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive9</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>8624a5cbf6c64ae1ac9a9656c876557d</ReferenceToGuid>
             </EndPointPrimitive9>
-            <EndPointPrimitive11 Ref="67" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive11 Ref="65" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0,1.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive11</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>a49020a8336046108b33635b5ab7118b</ReferenceToGuid>
             </EndPointPrimitive11>
-            <EndPointPrimitive12 Ref="68" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive12 Ref="66" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0.4,1.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive12</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>690b8461d81248f4b4f1590e77e43469</ReferenceToGuid>
             </EndPointPrimitive12>
-            <EndPointPrimitive2 Ref="69" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive2 Ref="67" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>3.46,1.3,0,0</ClientRectangle>
               <Guid>cda24b56e71645baab06ba00a507dd55</Guid>
               <Name>EndPointPrimitive2</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>ee36695ce58948d3b63149c029c2e34f</ReferenceToGuid>
             </EndPointPrimitive2>
-            <EndPointPrimitive3 Ref="70" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive3 Ref="68" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>4.25,1.3,0,0</ClientRectangle>
               <Guid>054f6b8b6dbf47d1be455945467d8e40</Guid>
               <Name>EndPointPrimitive3</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>e3a0fd6265194c0190c76d9ebe3912b1</ReferenceToGuid>
             </EndPointPrimitive3>
-            <EndPointPrimitive4 Ref="71" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive4 Ref="69" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>5.43,1.3,0,0</ClientRectangle>
               <Guid>244c858929b844109f7f113b432c3ba0</Guid>
               <Name>EndPointPrimitive4</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>8624a5cbf6c64ae1ac9a9656c876557d</ReferenceToGuid>
             </EndPointPrimitive4>
-            <EndPointPrimitive5 Ref="72" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive5 Ref="70" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>6.85,1.3,0,0</ClientRectangle>
               <Guid>3b04ec5c020d4d61b8f9031dd8528658</Guid>
               <Name>EndPointPrimitive5</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>f670aba851e7412698dce519832ea516</ReferenceToGuid>
             </EndPointPrimitive5>
-            <EndPointPrimitive6 Ref="73" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive6 Ref="71" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0,1.3,0,0</ClientRectangle>
               <Guid>a32b5648bcb14119a5f170b6ab297c0c</Guid>
               <Name>EndPointPrimitive6</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>a49020a8336046108b33635b5ab7118b</ReferenceToGuid>
             </EndPointPrimitive6>
-            <HorizontalLinePrimitive2 Ref="74" type="HorizontalLinePrimitive" isKey="true">
+            <HorizontalLinePrimitive2 Ref="72" type="HorizontalLinePrimitive" isKey="true">
               <ClientRectangle>0,1.3,7,0.01</ClientRectangle>
               <Color>Black</Color>
-              <EndCap Ref="75" type="Cap" isKey="true">
+              <EndCap Ref="73" type="Cap" isKey="true">
                 <Color>Black</Color>
               </EndCap>
               <Guid>124f90dbc19a456ca6b88d1dc6829d9c</Guid>
               <Name>HorizontalLinePrimitive2</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
-              <StartCap Ref="76" type="Cap" isKey="true">
+              <Parent isRef="37" />
+              <StartCap Ref="74" type="Cap" isKey="true">
                 <Color>Black</Color>
               </StartCap>
             </HorizontalLinePrimitive2>
-            <EndPointPrimitive1 Ref="77" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive1 Ref="75" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0.39,1.3,0,0</ClientRectangle>
               <Guid>2ace44e9c38c4c6cb31f93e38babc9c9</Guid>
               <Name>EndPointPrimitive1</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>690b8461d81248f4b4f1590e77e43469</ReferenceToGuid>
             </EndPointPrimitive1>
-            <EndPointPrimitive10 Ref="78" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive10 Ref="76" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>7,1.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive10</Name>
               <Page isRef="9" />
-              <Parent isRef="39" />
+              <Parent isRef="37" />
               <ReferenceToGuid>71c6239c5f33494a87f2fad2b73cb326</ReferenceToGuid>
             </EndPointPrimitive10>
           </Components>
@@ -1178,11 +1182,11 @@
           <Parent isRef="9" />
           <Sort isList="true" count="0" />
         </DataBand1>
-        <ReportSummaryBand8 Ref="79" type="ReportSummaryBand" isKey="true">
+        <ReportSummaryBand8 Ref="77" type="ReportSummaryBand" isKey="true">
           <Brush>Transparent</Brush>
           <ClientRectangle>0,6.6,7.13,0.6</ClientRectangle>
           <Components isList="true" count="11">
-            <Text43 Ref="80" type="Text" isKey="true">
+            <Text43 Ref="78" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
               <ClientRectangle>0,0.3,7,0.2</ClientRectangle>
@@ -1192,14 +1196,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text43</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <Text>Số tiền bằng chữ : {Table0.Bang_Chu}</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text43>
-            <Text126 Ref="81" type="Text" isKey="true">
+            <Text126 Ref="79" type="Text" isKey="true">
               <Border>Top, Left, Bottom;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
@@ -1211,7 +1215,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text126</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <Text>Tổng cộng:</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
@@ -1219,7 +1223,7 @@
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text126>
-            <Text13 Ref="82" type="Text" isKey="true">
+            <Text13 Ref="80" type="Text" isKey="true">
               <Border>Top, Right, Bottom;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <CanGrow>True</CanGrow>
@@ -1230,10 +1234,10 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text13</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <Text>{Table0.T_TT}</Text>
               <TextBrush>Black</TextBrush>
-              <TextFormat Ref="83" type="NumberFormat" isKey="true">
+              <TextFormat Ref="81" type="NumberFormat" isKey="true">
                 <DecimalDigits>0</DecimalDigits>
                 <GroupSeparator>.</GroupSeparator>
                 <NegativePattern>1</NegativePattern>
@@ -1244,74 +1248,74 @@
               <Type>DataColumn</Type>
               <VertAlignment>Center</VertAlignment>
             </Text13>
-            <HorizontalLinePrimitive3 Ref="84" type="HorizontalLinePrimitive" isKey="true">
+            <HorizontalLinePrimitive3 Ref="82" type="HorizontalLinePrimitive" isKey="true">
               <ClientRectangle>0,0,7,0.01</ClientRectangle>
               <Color>Black</Color>
-              <EndCap Ref="85" type="Cap" isKey="true">
+              <EndCap Ref="83" type="Cap" isKey="true">
                 <Color>Black</Color>
               </EndCap>
               <Guid>6cdcb53faa824f7892b600f9641a653c</Guid>
               <Name>HorizontalLinePrimitive3</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
-              <StartCap Ref="86" type="Cap" isKey="true">
+              <Parent isRef="77" />
+              <StartCap Ref="84" type="Cap" isKey="true">
                 <Color>Black</Color>
               </StartCap>
             </HorizontalLinePrimitive3>
-            <HorizontalLinePrimitive4 Ref="87" type="HorizontalLinePrimitive" isKey="true">
+            <HorizontalLinePrimitive4 Ref="85" type="HorizontalLinePrimitive" isKey="true">
               <ClientRectangle>0,0.3,7,0.01</ClientRectangle>
               <Color>Black</Color>
-              <EndCap Ref="88" type="Cap" isKey="true">
+              <EndCap Ref="86" type="Cap" isKey="true">
                 <Color>Black</Color>
               </EndCap>
               <Guid>d27397116d534269aa1bd15c57f5d507</Guid>
               <Name>HorizontalLinePrimitive4</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
-              <StartCap Ref="89" type="Cap" isKey="true">
+              <Parent isRef="77" />
+              <StartCap Ref="87" type="Cap" isKey="true">
                 <Color>Black</Color>
               </StartCap>
             </HorizontalLinePrimitive4>
-            <StartPointPrimitive17 Ref="90" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive17 Ref="88" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0.69,0.01,0,0</ClientRectangle>
               <Name>StartPointPrimitive17</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <ReferenceToGuid>f13ed24eeac84d82a46d4f9c8e557b65</ReferenceToGuid>
             </StartPointPrimitive17>
-            <EndPointPrimitive17 Ref="91" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive17 Ref="89" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0.69,0.33,0,0</ClientRectangle>
               <Name>EndPointPrimitive17</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <ReferenceToGuid>f13ed24eeac84d82a46d4f9c8e557b65</ReferenceToGuid>
             </EndPointPrimitive17>
-            <StartPointPrimitive18 Ref="92" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive18 Ref="90" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0.3,0.01,0,0</ClientRectangle>
               <Name>StartPointPrimitive18</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <ReferenceToGuid>617e608b9e884c7e8038660a93404b6d</ReferenceToGuid>
             </StartPointPrimitive18>
-            <EndPointPrimitive18 Ref="93" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive18 Ref="91" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0.3,0.33,0,0</ClientRectangle>
               <Name>EndPointPrimitive18</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <ReferenceToGuid>617e608b9e884c7e8038660a93404b6d</ReferenceToGuid>
             </EndPointPrimitive18>
-            <StartPointPrimitive13 Ref="94" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+            <StartPointPrimitive13 Ref="92" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
               <ClientRectangle>0,0,0,0</ClientRectangle>
               <Name>StartPointPrimitive13</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <ReferenceToGuid>d4dbe0d8c4f84135bbf922849a9a2c4e</ReferenceToGuid>
             </StartPointPrimitive13>
-            <EndPointPrimitive13 Ref="95" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive13 Ref="93" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>0,0.3,0,0</ClientRectangle>
               <Name>EndPointPrimitive13</Name>
               <Page isRef="9" />
-              <Parent isRef="79" />
+              <Parent isRef="77" />
               <ReferenceToGuid>d4dbe0d8c4f84135bbf922849a9a2c4e</ReferenceToGuid>
             </EndPointPrimitive13>
           </Components>
@@ -1321,12 +1325,12 @@
           <Page isRef="9" />
           <Parent isRef="9" />
         </ReportSummaryBand8>
-        <ReportSummaryBand4 Ref="96" type="ReportSummaryBand" isKey="true">
+        <ReportSummaryBand4 Ref="94" type="ReportSummaryBand" isKey="true">
           <Brush>Transparent</Brush>
           <CanGrow>False</CanGrow>
-          <ClientRectangle>0,7.6,7.13,3.3</ClientRectangle>
-          <Components isList="true" count="12">
-            <Text30 Ref="97" type="Text" isKey="true">
+          <ClientRectangle>0,7.6,7.13,2.2</ClientRectangle>
+          <Components isList="true" count="9">
+            <Text30 Ref="95" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
@@ -1338,7 +1342,7 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text30</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>1.2 Chính sách ưu đãi áp dụng: {Table0.ND_CTKM}</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
@@ -1346,7 +1350,7 @@
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text30>
-            <Text81 Ref="98" type="Text" isKey="true">
+            <Text81 Ref="96" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
@@ -1358,14 +1362,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text81</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>1.3 Thanh toán tiền mua xe</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text81>
-            <Text85 Ref="99" type="Text" isKey="true">
+            <Text85 Ref="97" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
@@ -1377,14 +1381,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text85</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>Thanh toán bằng tiền mặt hoặc chuyển khoản. Sau khi trừ đi phần giá trị khuyến mãi bằng tiền mặt (nếu có) tại Khoản 1.2 Điều này thì số tiền khách hàng còn phải thanh toán là &lt;b&gt; {Format("{0:N0}",Table0.T_TT)} VNĐ &lt;/b&gt; (&lt;i&gt; Bằng chữ: {Table0.Bang_Chu}&lt;/i&gt;).</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text85>
-            <Text87 Ref="100" type="Text" isKey="true">
+            <Text87 Ref="98" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
@@ -1396,14 +1400,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text87</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>&lt;b&gt;Đợt 1:&lt;/b&gt; Khách Hàng đặt cọc cho Bên Bán số tiền &lt;b&gt;{Format("{0:N0}", Table0.T_GT1)} VNĐ &lt;/b&gt; (&lt;i&gt; Bằng chữ : {Table0.Bang_Chu_GT1}) &lt;/i&gt; trong vòng 03 (ba) ngày làm việc kể từ ngày ký Hợp Đồng nhưng không muộn hơn thời hạn áp dụng chính sách ưu đãi theo Điều 1.2. Tiền đặt cọc sẽ được chuyển thành khoản thanh toán mua Xe khi Bên Bán xuất hóa đơn. Nếu Khách Hàng đã đặt cọc theo Đơn đặt hàng và đặt cọc mua xe điện VinFast trước đó, tiền đặt cọc đó sẽ được trừ vào khoản đặt cọc Đợt 1 của Hợp Đồng này.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text87>
-            <Text82 Ref="101" type="Text" isKey="true">
+            <Text82 Ref="99" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
@@ -1414,14 +1418,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text82</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>a)</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text82>
-            <Text88 Ref="102" type="Text" isKey="true">
+            <Text88 Ref="100" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
@@ -1432,13 +1436,13 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text88</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>Tiến độ các đợt thanh toán tiếp theo như sau:</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
             </Text88>
-            <Text89 Ref="103" type="Text" isKey="true">
+            <Text89 Ref="101" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
@@ -1449,14 +1453,14 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text89</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>Khách Hàng lựa chọn một trong hai hình thức thanh toán trả thẳng hoặc trả góp.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text89>
-            <Text95 Ref="104" type="Text" isKey="true">
+            <Text95 Ref="102" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
@@ -1467,69 +1471,18 @@
               <Margins>0,0,0,0</Margins>
               <Name>Text95</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <Text>b)</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
             </Text95>
-            <Text90 Ref="105" type="Text" isKey="true">
-              <Brush>Transparent</Brush>
-              <CanBreak>True</CanBreak>
-              <CanGrow>True</CanGrow>
-              <ClientRectangle>0.2,2.4,6.8,0.2</ClientRectangle>
-              <Conditions isList="true" count="0" />
-              <Font>Times New Roman,11,Underline</Font>
-              <Guid>eab25790b4c4449f8b26097848869d1e</Guid>
-              <Margins>0,0,0,0</Margins>
-              <Name>Text90</Name>
-              <Page isRef="9" />
-              <Parent isRef="96" />
-              <Text>Thanh toán trả thẳng:</Text>
-              <TextBrush>Black</TextBrush>
-              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
-              <Type>Expression</Type>
-              <VertAlignment>Center</VertAlignment>
-            </Text90>
-            <Text92 Ref="106" type="Text" isKey="true">
-              <AllowHtmlTags>True</AllowHtmlTags>
-              <Brush>Transparent</Brush>
-              <CanBreak>True</CanBreak>
-              <CanGrow>True</CanGrow>
-              <ClientRectangle>0.2,2.6,6.8,0.6</ClientRectangle>
-              <Conditions isList="true" count="0" />
-              <Font>Times New Roman,11</Font>
-              <Guid>cba03101a3a94209beb12dfa3f1b2cd0</Guid>
-              <Margins>0,0,0,0</Margins>
-              <Name>Text92</Name>
-              <Page isRef="9" />
-              <Parent isRef="96" />
-              <Text>&lt;b&gt;Đợt 2:&lt;/b&gt; {Format("{0:N0}", Table0.T_GT2)} VNĐ &lt;i&gt; (Bằng chữ : {Table0.Bang_Chu_GT2}) &lt;/i&gt;   Khách Hàng thanh toán trong vòng 07 (bảy) ngày làm việc kể từ ngày Bên Bán thông báo về việc Xe sẵn có để giao cho Khách Hàng.</Text>
-              <TextBrush>Black</TextBrush>
-              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
-              <TextQuality>Wysiwyg</TextQuality>
-              <Type>Expression</Type>
-              <VertAlignment>Center</VertAlignment>
-            </Text92>
-            <CheckBox1 Ref="107" type="CheckBox" isKey="true">
-              <Border>All;Black;1;Solid;False;4;Black</Border>
-              <Brush>Transparent</Brush>
-              <Checked>{IIF(Table0.Tra_Thang = 1,True,False)}</Checked>
-              <ClientRectangle>0,2.4,0.2,0.2</ClientRectangle>
-              <Conditions isList="true" count="0" />
-              <ContourColor>Black</ContourColor>
-              <Guid>c4db0fc7188447de9fe5b6611279bd8f</Guid>
-              <Name>CheckBox1</Name>
-              <Page isRef="9" />
-              <Parent isRef="96" />
-              <TextBrush>Black</TextBrush>
-            </CheckBox1>
-            <EndPointPrimitive19 Ref="108" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <EndPointPrimitive19 Ref="103" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>1.62,0.76,0,0</ClientRectangle>
               <Guid>dff3f4c65e954479921d11871c6e14d1</Guid>
               <Name>EndPointPrimitive19</Name>
               <Page isRef="9" />
-              <Parent isRef="96" />
+              <Parent isRef="94" />
               <ReferenceToGuid>af2bb46596494ab78050d90a015edaf6</ReferenceToGuid>
             </EndPointPrimitive19>
           </Components>
@@ -1540,115 +1493,115 @@
           <Page isRef="9" />
           <Parent isRef="9" />
         </ReportSummaryBand4>
-        <VerticalLinePrimitive3 Ref="109" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive3 Ref="104" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>3.6,4.9,0.01,1.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="110" type="Cap" isKey="true">
+          <EndCap Ref="105" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>ee36695ce58948d3b63149c029c2e34f</Guid>
           <Name>VerticalLinePrimitive3</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="111" type="Cap" isKey="true">
+          <StartCap Ref="106" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive3>
-        <VerticalLinePrimitive4 Ref="112" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive4 Ref="107" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>4.4,4.9,0.01,1.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="113" type="Cap" isKey="true">
+          <EndCap Ref="108" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>e3a0fd6265194c0190c76d9ebe3912b1</Guid>
           <Name>VerticalLinePrimitive4</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="114" type="Cap" isKey="true">
+          <StartCap Ref="109" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive4>
-        <VerticalLinePrimitive5 Ref="115" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive5 Ref="110" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>5.6,4.9,0.01,1.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="116" type="Cap" isKey="true">
+          <EndCap Ref="111" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>8624a5cbf6c64ae1ac9a9656c876557d</Guid>
           <Name>VerticalLinePrimitive5</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="117" type="Cap" isKey="true">
+          <StartCap Ref="112" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive5>
-        <VerticalLinePrimitive7 Ref="118" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive7 Ref="113" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>0,4.9,0.01,1.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="119" type="Cap" isKey="true">
+          <EndCap Ref="114" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>a49020a8336046108b33635b5ab7118b</Guid>
           <Name>VerticalLinePrimitive7</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="120" type="Cap" isKey="true">
+          <StartCap Ref="115" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive7>
-        <VerticalLinePrimitive1 Ref="121" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive1 Ref="116" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>0.4,4.9,0.01,1.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="122" type="Cap" isKey="true">
+          <EndCap Ref="117" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>690b8461d81248f4b4f1590e77e43469</Guid>
           <Name>VerticalLinePrimitive1</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="123" type="Cap" isKey="true">
+          <StartCap Ref="118" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive1>
-        <VerticalLinePrimitive2 Ref="124" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive2 Ref="119" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>7,4.9,0.01,1.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="125" type="Cap" isKey="true">
+          <EndCap Ref="120" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>71c6239c5f33494a87f2fad2b73cb326</Guid>
           <Name>VerticalLinePrimitive2</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="126" type="Cap" isKey="true">
+          <StartCap Ref="121" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive2>
-        <StartPointPrimitive16 Ref="127" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+        <StartPointPrimitive16 Ref="122" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
           <ClientRectangle>7.15,6.61,0,0</ClientRectangle>
           <Name>StartPointPrimitive16</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
           <ReferenceToGuid>c4b99b4d9c8249d58df6cca8b4b60ef3</ReferenceToGuid>
         </StartPointPrimitive16>
-        <EndPointPrimitive16 Ref="128" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+        <EndPointPrimitive16 Ref="123" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
           <ClientRectangle>7.15,6.93,0,0</ClientRectangle>
           <Name>EndPointPrimitive16</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
           <ReferenceToGuid>c4b99b4d9c8249d58df6cca8b4b60ef3</ReferenceToGuid>
         </EndPointPrimitive16>
-        <VerticalLinePrimitive6 Ref="129" type="VerticalLinePrimitive" isKey="true">
+        <VerticalLinePrimitive6 Ref="124" type="VerticalLinePrimitive" isKey="true">
           <ClientRectangle>0,6.6,0.01,0.3</ClientRectangle>
           <Color>Black</Color>
-          <EndCap Ref="130" type="Cap" isKey="true">
+          <EndCap Ref="125" type="Cap" isKey="true">
             <Color>Black</Color>
           </EndCap>
           <Guid>d4dbe0d8c4f84135bbf922849a9a2c4e</Guid>
           <Name>VerticalLinePrimitive6</Name>
           <Page isRef="9" />
           <Parent isRef="9" />
-          <StartCap Ref="131" type="Cap" isKey="true">
+          <StartCap Ref="126" type="Cap" isKey="true">
             <Color>Black</Color>
           </StartCap>
         </VerticalLinePrimitive6>
@@ -1662,52 +1615,52 @@
       <PaperSize>A4</PaperSize>
       <PrintHeadersFootersFromPreviousPage>True</PrintHeadersFootersFromPreviousPage>
       <Report isRef="0" />
-      <Watermark Ref="132" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+      <Watermark Ref="127" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
         <Font>Arial,100</Font>
         <ShowBehind>True</ShowBehind>
         <TextBrush>[50:0:0:0]</TextBrush>
       </Watermark>
     </Page1>
-    <Page2 Ref="133" type="Page" isKey="true">
+    <Page2 Ref="128" type="Page" isKey="true">
       <Border>None;Black;2;Solid;False;4;Black</Border>
       <Brush>Transparent</Brush>
-      <Components isList="true" count="9">
-        <ReportSummaryBand2 Ref="134" type="ReportSummaryBand" isKey="true">
+      <Components isList="true" count="3">
+        <ReportSummaryBand2 Ref="129" type="ReportSummaryBand" isKey="true">
           <Brush>Transparent</Brush>
           <CanBreak>True</CanBreak>
-          <ClientRectangle>0,0.2,7.13,4.6</ClientRectangle>
-          <Components isList="true" count="12">
-            <Text93 Ref="135" type="Text" isKey="true">
+          <ClientRectangle>0,0.2,7.13,6.6</ClientRectangle>
+          <Components isList="true" count="21">
+            <Text93 Ref="130" type="Text" isKey="true">
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
-              <ClientRectangle>0.2,0,6.8,0.2</ClientRectangle>
+              <ClientRectangle>0.2,0.8,6.8,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11,Underline</Font>
               <Guid>3ae350b860ba445082ce919bc47fd901</Guid>
               <Margins>0,0,0,0</Margins>
               <Name>Text93</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>Thanh toán trả góp:</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text93>
-            <Text94 Ref="136" type="Text" isKey="true">
+            <Text94 Ref="131" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
-              <ClientRectangle>0.2,0.2,6.8,0.7</ClientRectangle>
+              <ClientRectangle>0.2,1,6.8,0.7</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11</Font>
               <Guid>5560e52bec1f4b32b95033ce1e927658</Guid>
               <Margins>0,0,0,0</Margins>
               <Name>Text94</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>&lt;b&gt;Đợt 2 &lt;/b&gt; Khách Hàng thanh toán trong vòng 07 (bảy) ngày làm việc kể từ ngày Bên Bán thông báo về việc Xe sẵn có để giao cho Khách Hàng hoặc thanh toán theo thỏa thuận khác giữa Các Bên, Khách Hàng đồng thời bàn giao cho Bên Bán bản gốc Thông Báo Tín Dụng của ngân hàng cam kết cho Khách Hàng vay số tiền để mua Xe.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
@@ -1715,32 +1668,32 @@
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text94>
-            <CheckBox2 Ref="137" type="CheckBox" isKey="true">
+            <CheckBox2 Ref="132" type="CheckBox" isKey="true">
               <Border>All;Black;1;Solid;False;4;Black</Border>
               <Brush>Transparent</Brush>
               <Checked>{IIF(Table0.Tra_Gop = 1,True,False)}</Checked>
-              <ClientRectangle>0,0,0.2,0.2</ClientRectangle>
+              <ClientRectangle>0,0.8,0.2,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <ContourColor>Black</ContourColor>
               <Guid>aa63c9ea54614152b769f27d76be62e2</Guid>
               <Name>CheckBox2</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <TextBrush>Black</TextBrush>
             </CheckBox2>
-            <Text96 Ref="138" type="Text" isKey="true">
+            <Text96 Ref="133" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
-              <ClientRectangle>0.2,0.9,6.8,0.6</ClientRectangle>
+              <ClientRectangle>0.2,1.7,6.8,0.6</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11</Font>
               <Guid>bcc07a63f12d4121851e9cfce949ee39</Guid>
               <Margins>0,0,0,0</Margins>
               <Name>Text96</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>&lt;b&gt;Đợt 3&lt;/b&gt; Số tiền này phải được ngân hàng cấp Thông Báo Tín Dụng thanh toán vào tài khoản của Bên Bán trong vòng 05 (năm) ngày làm việc kể từ ngày Bên Bán và Khách Hàng bàn giao giấy hẹn trả kết quả đăng ký Xe cho ngân hàng này.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
@@ -1748,38 +1701,38 @@
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text96>
-            <Text98 Ref="139" type="Text" isKey="true">
+            <Text98 Ref="134" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
-              <ClientRectangle>0,1.6,7,0.2</ClientRectangle>
+              <ClientRectangle>0,2.4,7,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11</Font>
               <Guid>5caf8510c95f4e43a9d6acb031b60624</Guid>
               <Margins>0,0,0,0</Margins>
               <Name>Text98</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>1.3	Các điều khoản khác của Hợp đồng số &lt;b&gt;{Table0.Ma_HD_KH} {Table0.Ngay_HD}&lt;/b&gt; không thay đổi.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text98>
-            <Text99 Ref="140" type="Text" isKey="true">
+            <Text99 Ref="135" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
               <CanBreak>True</CanBreak>
               <CanGrow>True</CanGrow>
-              <ClientRectangle>0,1.8,7,0.6</ClientRectangle>
+              <ClientRectangle>0,2.6,7,0.6</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11</Font>
               <Guid>0f11e03c3e754502bb60244c94c0f0fa</Guid>
               <Margins>0,0,0,0</Margins>
               <Name>Text99</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>Phụ lục này là một phần không thể thiếu của Hợp đồng số &lt;b&gt;{Table0.Ma_HD_KH} {Table0.Ngay_HD}&lt;/b&gt;.&lt;br&gt;
 Phụ lục hợp đồng được lập thành bốn (04) bản bằng tiếng Việt, mỗi Bên giữ 02 bản có giá trị pháp lý như nhau và có hiệu lực kể từ ngày ký.
 </Text>
@@ -1788,174 +1741,227 @@ Phụ lục hợp đồng được lập thành bốn (04) bản bằng tiếng 
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
             </Text99>
-            <Text100 Ref="141" type="Text" isKey="true">
+            <Text100 Ref="136" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
-              <ClientRectangle>0,2.8,3.6,0.2</ClientRectangle>
+              <ClientRectangle>0,3.6,3.6,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11,Bold</Font>
               <Guid>caa8298a1141464ebd9e350b8febf83d</Guid>
               <HorAlignment>Center</HorAlignment>
               <Margins>0,0,0,0</Margins>
               <Name>Text100</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>KHÁCH HÀNG</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text100>
-            <Text101 Ref="142" type="Text" isKey="true">
+            <Text101 Ref="137" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
-              <ClientRectangle>3.6,2.8,3.4,0.2</ClientRectangle>
+              <ClientRectangle>3.6,3.6,3.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11,Bold</Font>
               <Guid>1772595788444aaebf323e514c762734</Guid>
               <HorAlignment>Center</HorAlignment>
               <Margins>0,0,0,0</Margins>
               <Name>Text101</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>BÊN BÁN</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text101>
-            <Text102 Ref="143" type="Text" isKey="true">
+            <Text102 Ref="138" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
-              <ClientRectangle>3.6,3,3.4,0.2</ClientRectangle>
+              <ClientRectangle>3.6,3.8,3.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11,Bold</Font>
               <Guid>9aeafd78e11f487e8aef6c8011eb9b11</Guid>
               <HorAlignment>Center</HorAlignment>
               <Margins>0,0,0,0</Margins>
               <Name>Text102</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>{ToUpperCase(Table0.Cv_Ky_KD)}</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text102>
-            <Text2 Ref="144" type="Text" isKey="true">
+            <Text2 Ref="139" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
-              <ClientRectangle>0,4.4,3.6,0.2</ClientRectangle>
+              <ClientRectangle>0,5.2,3.6,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11,Bold</Font>
               <Guid>388142b89e194418a6873859f06c9fe7</Guid>
               <HorAlignment>Center</HorAlignment>
               <Margins>0,0,0,0</Margins>
               <Name>Text2</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>{ToUpperCase(Table0.Ong_Ba)}</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text2>
-            <Text3 Ref="145" type="Text" isKey="true">
+            <Text3 Ref="140" type="Text" isKey="true">
               <AllowHtmlTags>True</AllowHtmlTags>
               <Brush>Transparent</Brush>
-              <ClientRectangle>3.6,4.4,3.4,0.2</ClientRectangle>
+              <ClientRectangle>3.6,5.2,3.4,0.2</ClientRectangle>
               <Conditions isList="true" count="0" />
               <Font>Times New Roman,11,Bold</Font>
               <Guid>3785a4549e9647f98fd0d205170c3f83</Guid>
               <HorAlignment>Center</HorAlignment>
               <Margins>0,0,0,0</Margins>
               <Name>Text3</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <Text>{ToUpperCase(Table0.Dai_Dien_Cty)}</Text>
               <TextBrush>Black</TextBrush>
               <TextQuality>Wysiwyg</TextQuality>
               <Type>Expression</Type>
               <VertAlignment>Center</VertAlignment>
             </Text3>
-            <EndPointPrimitive20 Ref="146" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+            <Text31 Ref="141" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanBreak>True</CanBreak>
+              <CanGrow>True</CanGrow>
+              <CanShrink>True</CanShrink>
+              <ClientRectangle>0.2,0,6.8,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Times New Roman,11,Underline</Font>
+              <Guid>80c63d3810c541e7b3639d2093731216</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text31</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <Text>Thanh toán trả thẳng:</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text31>
+            <Text32 Ref="142" type="Text" isKey="true">
+              <AllowHtmlTags>True</AllowHtmlTags>
+              <Brush>Transparent</Brush>
+              <CanBreak>True</CanBreak>
+              <CanGrow>True</CanGrow>
+              <CanShrink>True</CanShrink>
+              <ClientRectangle>0.2,0.2,6.8,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Times New Roman,11</Font>
+              <Guid>90111598e2764a12b7905aef83b35bd0</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text32</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <Text>&lt;b&gt;Đợt 2:&lt;/b&gt; {Format("{0:N0}", Table0.T_GT2)} VNĐ &lt;i&gt; (Bằng chữ : {Table0.Bang_Chu_GT2}) &lt;/i&gt;   Khách Hàng thanh toán trong vòng 07 (bảy) ngày làm việc kể từ ngày Bên Bán thông báo về việc Xe sẵn có để giao cho Khách Hàng.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text32>
+            <CheckBox3 Ref="143" type="CheckBox" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <Checked>{IIF(Table0.Tra_Thang = 1,True,False)}</Checked>
+              <ClientRectangle>0,0,0.2,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <ContourColor>Black</ContourColor>
+              <Guid>889fd44bb70f428798f9288e18cabf5c</Guid>
+              <Name>CheckBox3</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <TextBrush>Black</TextBrush>
+            </CheckBox3>
+            <EndPointPrimitive20 Ref="144" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
               <ClientRectangle>1.62,0.76,0,0</ClientRectangle>
               <Guid>3eaadc3ea0d34c7ea314b27bf553e9d6</Guid>
               <Name>EndPointPrimitive20</Name>
-              <Page isRef="133" />
-              <Parent isRef="134" />
+              <Page isRef="128" />
+              <Parent isRef="129" />
               <ReferenceToGuid>af2bb46596494ab78050d90a015edaf6</ReferenceToGuid>
             </EndPointPrimitive20>
+            <EndPointPrimitive27 Ref="145" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>3.46,6,0,0</ClientRectangle>
+              <Guid>cda24b56e71645baab06ba00a507dd55</Guid>
+              <Name>EndPointPrimitive27</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <ReferenceToGuid>ee36695ce58948d3b63149c029c2e34f</ReferenceToGuid>
+            </EndPointPrimitive27>
+            <EndPointPrimitive28 Ref="146" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>4.25,6,0,0</ClientRectangle>
+              <Guid>054f6b8b6dbf47d1be455945467d8e40</Guid>
+              <Name>EndPointPrimitive28</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <ReferenceToGuid>e3a0fd6265194c0190c76d9ebe3912b1</ReferenceToGuid>
+            </EndPointPrimitive28>
+            <EndPointPrimitive29 Ref="147" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>5.43,6,0,0</ClientRectangle>
+              <Guid>244c858929b844109f7f113b432c3ba0</Guid>
+              <Name>EndPointPrimitive29</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <ReferenceToGuid>8624a5cbf6c64ae1ac9a9656c876557d</ReferenceToGuid>
+            </EndPointPrimitive29>
+            <EndPointPrimitive30 Ref="148" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>6.85,6,0,0</ClientRectangle>
+              <Guid>3b04ec5c020d4d61b8f9031dd8528658</Guid>
+              <Name>EndPointPrimitive30</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <ReferenceToGuid>f670aba851e7412698dce519832ea516</ReferenceToGuid>
+            </EndPointPrimitive30>
+            <EndPointPrimitive31 Ref="149" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>0,6,0,0</ClientRectangle>
+              <Guid>a32b5648bcb14119a5f170b6ab297c0c</Guid>
+              <Name>EndPointPrimitive31</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <ReferenceToGuid>a49020a8336046108b33635b5ab7118b</ReferenceToGuid>
+            </EndPointPrimitive31>
+            <EndPointPrimitive32 Ref="150" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>0.39,6,0,0</ClientRectangle>
+              <Guid>2ace44e9c38c4c6cb31f93e38babc9c9</Guid>
+              <Name>EndPointPrimitive32</Name>
+              <Page isRef="128" />
+              <Parent isRef="129" />
+              <ReferenceToGuid>690b8461d81248f4b4f1590e77e43469</ReferenceToGuid>
+            </EndPointPrimitive32>
           </Components>
           <Conditions isList="true" count="0" />
           <Guid>737281436a3a4f4ea8029af8f92c143a</Guid>
           <KeepReportSummaryTogether>False</KeepReportSummaryTogether>
           <Name>ReportSummaryBand2</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
+          <Page isRef="128" />
+          <Parent isRef="128" />
         </ReportSummaryBand2>
-        <StartPointPrimitive19 Ref="147" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+        <StartPointPrimitive19 Ref="151" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
           <ClientRectangle>7.15,6.6,0,0</ClientRectangle>
           <Name>StartPointPrimitive19</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
+          <Page isRef="128" />
+          <Parent isRef="128" />
           <ReferenceToGuid>c4b99b4d9c8249d58df6cca8b4b60ef3</ReferenceToGuid>
         </StartPointPrimitive19>
-        <EndPointPrimitive26 Ref="148" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+        <EndPointPrimitive26 Ref="152" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
           <ClientRectangle>7.15,6.92,0,0</ClientRectangle>
           <Name>EndPointPrimitive26</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
+          <Page isRef="128" />
+          <Parent isRef="128" />
           <ReferenceToGuid>c4b99b4d9c8249d58df6cca8b4b60ef3</ReferenceToGuid>
         </EndPointPrimitive26>
-        <EndPointPrimitive27 Ref="149" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
-          <ClientRectangle>3.46,6.2,0,0</ClientRectangle>
-          <Guid>cda24b56e71645baab06ba00a507dd55</Guid>
-          <Name>EndPointPrimitive27</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
-          <ReferenceToGuid>ee36695ce58948d3b63149c029c2e34f</ReferenceToGuid>
-        </EndPointPrimitive27>
-        <EndPointPrimitive28 Ref="150" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
-          <ClientRectangle>4.25,6.2,0,0</ClientRectangle>
-          <Guid>054f6b8b6dbf47d1be455945467d8e40</Guid>
-          <Name>EndPointPrimitive28</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
-          <ReferenceToGuid>e3a0fd6265194c0190c76d9ebe3912b1</ReferenceToGuid>
-        </EndPointPrimitive28>
-        <EndPointPrimitive29 Ref="151" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
-          <ClientRectangle>5.43,6.2,0,0</ClientRectangle>
-          <Guid>244c858929b844109f7f113b432c3ba0</Guid>
-          <Name>EndPointPrimitive29</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
-          <ReferenceToGuid>8624a5cbf6c64ae1ac9a9656c876557d</ReferenceToGuid>
-        </EndPointPrimitive29>
-        <EndPointPrimitive30 Ref="152" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
-          <ClientRectangle>6.85,6.2,0,0</ClientRectangle>
-          <Guid>3b04ec5c020d4d61b8f9031dd8528658</Guid>
-          <Name>EndPointPrimitive30</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
-          <ReferenceToGuid>f670aba851e7412698dce519832ea516</ReferenceToGuid>
-        </EndPointPrimitive30>
-        <EndPointPrimitive31 Ref="153" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
-          <ClientRectangle>0,6.2,0,0</ClientRectangle>
-          <Guid>a32b5648bcb14119a5f170b6ab297c0c</Guid>
-          <Name>EndPointPrimitive31</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
-          <ReferenceToGuid>a49020a8336046108b33635b5ab7118b</ReferenceToGuid>
-        </EndPointPrimitive31>
-        <EndPointPrimitive32 Ref="154" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
-          <ClientRectangle>0.39,6.2,0,0</ClientRectangle>
-          <Guid>2ace44e9c38c4c6cb31f93e38babc9c9</Guid>
-          <Name>EndPointPrimitive32</Name>
-          <Page isRef="133" />
-          <Parent isRef="133" />
-          <ReferenceToGuid>690b8461d81248f4b4f1590e77e43469</ReferenceToGuid>
-        </EndPointPrimitive32>
       </Components>
       <Conditions isList="true" count="0" />
       <Guid>1e0e4c576dd04f939f3e267adb7173f7</Guid>
@@ -1966,14 +1972,14 @@ Phụ lục hợp đồng được lập thành bốn (04) bản bằng tiếng 
       <PaperSize>A4</PaperSize>
       <PrintHeadersFootersFromPreviousPage>True</PrintHeadersFootersFromPreviousPage>
       <Report isRef="0" />
-      <Watermark Ref="155" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+      <Watermark Ref="153" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
         <Font>Arial,100</Font>
         <ShowBehind>True</ShowBehind>
         <TextBrush>[50:0:0:0]</TextBrush>
       </Watermark>
     </Page2>
   </Pages>
-  <PrinterSettings Ref="156" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <PrinterSettings Ref="154" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
   <ReferencedAssemblies isList="true" count="8">
     <value>System.Dll</value>
     <value>System.Drawing.Dll</value>
@@ -1985,10 +1991,10 @@ Phụ lục hợp đồng được lập thành bốn (04) bản bằng tiếng 
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>11/20/2026 8:12:29 AM</ReportChanged>
+  <ReportChanged>12/14/2026 10:22:11 AM</ReportChanged>
   <ReportCreated>1/11/2017 3:48:09 PM</ReportCreated>
-  <ReportFile>D:\Cyber\VINFAST_OMODA_QuangNgai\Repo\PLX00.mrt</ReportFile>
-  <ReportGuid>96e3fb056947461dbf6ff88adceaeaf6</ReportGuid>
+  <ReportFile>D:\Cyber\Public_CyberVinfastNLX_ONJ_Portable\Repo\PLX00.mrt</ReportFile>
+  <ReportGuid>3e82ca93c0de48928c40f85200b542a9</ReportGuid>
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Inches</ReportUnit>
@@ -2019,7 +2025,7 @@ End Namespace
 </Script>
   <ScriptLanguage>VB</ScriptLanguage>
   <Styles isList="true" count="1">
-    <StyleData1 Ref="157" type="Stimulsoft.Report.StiStyle" isKey="true">
+    <StyleData1 Ref="155" type="Stimulsoft.Report.StiStyle" isKey="true">
       <AllowUseBorderFormatting>False</AllowUseBorderFormatting>
       <AllowUseBorderSides>False</AllowUseBorderSides>
       <AllowUseFont>False</AllowUseFont>
