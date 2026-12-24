@@ -1619,7 +1619,6 @@
       <Report isRef="0" />
       <Watermark Ref="127" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
         <Font>Arial,100</Font>
-        <Text>CYBER DRAFT</Text>
         <TextBrush>[50:0:0:0]</TextBrush>
       </Watermark>
     </Page1>
@@ -1663,7 +1662,7 @@
               <Name>Text94</Name>
               <Page isRef="128" />
               <Parent isRef="129" />
-              <Text>&lt;b&gt;Đợt 2 &lt;/b&gt; Khách Hàng thanh toán trong vòng 07 (bảy) ngày làm việc kể từ ngày Bên Bán thông báo về việc Xe sẵn có để giao cho Khách Hàng hoặc thanh toán theo thỏa thuận khác giữa Các Bên, Khách Hàng đồng thời bàn giao cho Bên Bán bản gốc Thông Báo Tín Dụng của ngân hàng cam kết cho Khách Hàng vay số tiền để mua Xe.</Text>
+              <Text>&lt;b&gt;Đợt 2:&lt;/b&gt; {Format("{0:N0}", Table0.T_GT2)} VNĐ &lt;i&gt; (Bằng chữ : {Table0.Bang_Chu_GT2}) &lt;/i&gt;   Khách Hàng thanh toán trong vòng 07 (bảy) ngày làm việc kể từ ngày Bên Bán thông báo về việc Xe sẵn có để giao cho Khách Hàng hoặc thanh toán theo thỏa thuận khác giữa Các Bên, Khách Hàng đồng thời bàn giao cho Bên Bán bản gốc Thông Báo Tín Dụng của ngân hàng cam kết cho Khách Hàng vay số tiền {Format("{0:N0}", Table0.T_Tien_NH)} VNĐ &lt;i&gt;(Bằng chữ: {Table0.Bang_Chu_T_Tien_NH})&lt;/i&gt; để mua Xe.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
@@ -1696,7 +1695,7 @@
               <Name>Text96</Name>
               <Page isRef="128" />
               <Parent isRef="129" />
-              <Text>&lt;b&gt;Đợt 3&lt;/b&gt; Số tiền này phải được ngân hàng cấp Thông Báo Tín Dụng thanh toán vào tài khoản của Bên Bán trong vòng 05 (năm) ngày làm việc kể từ ngày Bên Bán và Khách Hàng bàn giao giấy hẹn trả kết quả đăng ký Xe cho ngân hàng này.</Text>
+              <Text>&lt;b&gt;Đợt 3&lt;/b&gt; {Format("{0:N0}", Table0.T_Tien_NH)} VNĐ &lt;i&gt;(Bằng chữ: {Table0.Bang_Chu_T_Tien_NH})&lt;/i&gt; Số tiền này phải được ngân hàng cấp Thông Báo Tín Dụng thanh toán vào tài khoản của Bên Bán trong vòng 05 (năm) ngày làm việc kể từ ngày Bên Bán và Khách Hàng bàn giao giấy hẹn trả kết quả đăng ký Xe cho ngân hàng này.</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
@@ -1994,10 +1993,10 @@ Phụ lục hợp đồng được lập thành bốn (04) bản bằng tiếng 
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>12/16/2026 1:35:11 PM</ReportChanged>
+  <ReportChanged>12/24/2026 11:36:57 AM</ReportChanged>
   <ReportCreated>1/11/2017 3:48:09 PM</ReportCreated>
   <ReportFile>D:\Cyber\Public_CyberVinfastNLX_ONJ_Portable\Repo\PLX_VF_Draft.mrt</ReportFile>
-  <ReportGuid>0e9ce176c66c4b24bb41e0d1aed39715</ReportGuid>
+  <ReportGuid>09ca0bcb091b48719ff52c53481512d0</ReportGuid>
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Inches</ReportUnit>
